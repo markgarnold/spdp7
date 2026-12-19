@@ -26,7 +26,7 @@ test546pi.py takes about a day to complete.  It does everything with fixed point
 ``1000*pi = 4000*atan(1) = 4000/1 - 4000/3 + 4000/5 - 4000/7 + 4000/9 ... = 3140`` which in octal is ``6104``.  It takes nested loops to accomplish this: an 
 outer loop for summing the reciprocals of odd denominators, and an inner loop for each quotient. I use the very inefficient "Childish" 
 division algorithm from p.318 of my book (Peano division).  This inefficient approach is useful for testing since it means millions of clock cycles 
-must yield correct bits to obtain decimal 3.14 as the final result.
+must yield correct bits to obtain decimal 3.14 as the final result.  For more details, see the comments in ``pdppi.asm`` and ``pdppi.prn``. 
 
 ### Acknowledgements
 
